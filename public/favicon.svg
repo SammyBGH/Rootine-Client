@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Rootine</title>
+  <rect width="64" height="64" rx="19" fill="#4b8d56"/>
+  <path d="M32 49V31" fill="none" stroke="#f5f7e8" stroke-linecap="round" stroke-width="3.2"/>
+  <path d="M32 37c-8 0-13-5-13-13 8 0 13 5 13 13Z" fill="none" stroke="#f5f7e8" stroke-linejoin="round" stroke-width="3.2"/>
+  <path d="M32 30c0-8 5-13 13-13 0 8-5 13-13 13Z" fill="none" stroke="#f5f7e8" stroke-linejoin="round" stroke-width="3.2"/>
+  <path d="M32 49c-1.2-3-3.2-5.1-6-6.5" fill="none" stroke="#f5f7e8" stroke-linecap="round" stroke-width="3.2"/>
+</svg>
