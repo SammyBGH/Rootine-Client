@@ -129,3 +129,29 @@
 .hero-refresh{min-height:100vh;min-height:100svh;}
 @media(max-width:1000px){.hero-refresh{min-height:100vh;min-height:100svh;justify-content:center}}
 @media(max-width:700px){.hero-refresh{min-height:100vh;min-height:100svh;justify-content:center;gap:clamp(14px,2.5svh,22px);padding:clamp(24px,4svh,40px) 6% 54px}.hero-refresh-image{height:clamp(230px,39svh,330px);margin:0 1%}.hero-bottomline{padding:9px 4%;gap:8px}}
+/* A quieter, clearer sort control that sits neatly with the category filters. */
+.products-refresh .sort-control{display:flex;align-items:center;gap:9px;margin-left:auto;padding:0;border:0;border-radius:0;background:transparent;color:#668064;font-size:8px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.products-refresh .sort-control:after{content:none}
+.sort-label{flex:0 0 auto}
+.sort-select-wrap{position:relative;display:inline-flex;align-items:center;min-height:38px;padding:0 11px;border:1px solid #9dbb93;border-radius:9px;background:#e3efdc;color:#2e613c;transition:border-color .2s,background .2s,box-shadow .2s}
+.sort-select-wrap:hover{border-color:#5c8b5b;background:#edf4e8}
+.sort-select-wrap:focus-within{border-color:#4b8050;box-shadow:0 0 0 3px #4b80501c}
+.products-refresh .sort-select-wrap select{appearance:none;-webkit-appearance:none;width:128px;max-width:128px;padding:9px 22px 9px 1px;border:0;border-radius:0;background:transparent;color:#2e613c;font:500 10px/1 'DM Sans',sans-serif;letter-spacing:0;text-transform:none;cursor:pointer}
+.products-refresh .sort-select-wrap select:focus-visible{outline:0}
+.sort-select-wrap>svg{position:absolute;right:9px;color:#567c56;pointer-events:none;transition:transform .2s}
+.sort-select-wrap:focus-within>svg{transform:rotate(180deg)}
+.products-refresh .sort-select-wrap option{background:#edf4e6;color:#285d39;font-size:13px}
+@media(max-width:700px){.products-refresh .refresh-filters{overflow:visible;flex-wrap:wrap;gap:6px 7px}.products-refresh .sort-control{gap:7px;padding:0;font-size:7px}.sort-select-wrap{min-height:34px;padding:0 8px;border-radius:8px}.products-refresh .sort-select-wrap select{width:112px;max-width:112px;padding:8px 20px 8px 0;font-size:9px}.sort-select-wrap>svg{right:7px;width:12px;height:12px}}
+/* Responsive shop filters: category chips on one rail, sort kept separate on phones. */
+.products-refresh .refresh-filters{display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:16px;overflow:visible;padding:11px 0;margin:22px 0 27px}
+.filter-options{display:flex;align-items:center;gap:7px;min-width:0;flex-wrap:wrap}
+.products-refresh .filter-options button{flex:0 0 auto;min-height:36px;padding:8px 15px;border:1px solid transparent;border-radius:999px;background:transparent;color:#466e4b;font-size:10px;line-height:1;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.products-refresh .filter-options button:hover{border-color:#89ab80;background:#c4ddba}
+.products-refresh .filter-options button.selected{border-color:#3d804c;background:#3d804c;color:#f6faeb}
+.products-refresh .filter-options button:focus-visible{outline:2px solid #2d693d;outline-offset:2px}
+.products-refresh .sort-control{flex:0 0 auto;width:auto;margin-left:auto}
+@media(max-width:700px){.products-refresh .refresh-filters{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:9px 0 10px;margin:16px 0 18px}.filter-options{width:100%;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:5px;padding:1px 1px 5px;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}.filter-options::-webkit-scrollbar{display:none}.products-refresh .filter-options button{min-height:34px;padding:8px 12px;font-size:9px}.products-refresh .sort-control{justify-self:end;width:max-content;max-width:100%;margin:0;gap:8px}.sort-select-wrap{min-height:34px}.products-refresh .sort-select-wrap select{width:128px;max-width:128px}}
+@media(max-width:360px){.products-refresh .refresh-filters{gap:6px}.products-refresh .filter-options button{padding:7px 10px;font-size:8px}.products-refresh .sort-control{font-size:7.5px}.products-refresh .sort-select-wrap select{width:116px;max-width:116px}}
+/* Keep filters and sorting on one aligned rail; the category list scrolls if tight. */
+@media(max-width:700px){.products-refresh .refresh-filters{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;margin:14px 0 18px}.filter-options{min-width:0;width:100%;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;align-items:center;gap:5px;padding:2px 1px;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}.filter-options::-webkit-scrollbar{display:none}.products-refresh .filter-options button{flex:0 0 auto;min-height:34px;padding:8px 11px;font-size:9px}.products-refresh .sort-control{justify-self:end;align-self:center;width:max-content;max-width:100%;margin:0;gap:6px;font-size:7px}.sort-select-wrap{min-height:34px;padding:0 8px}.products-refresh .sort-select-wrap select{width:112px;max-width:112px;padding:8px 19px 8px 0;font-size:9px}.sort-select-wrap>svg{right:7px;width:12px;height:12px}}
+@media(max-width:360px){.products-refresh .refresh-filters{grid-template-columns:minmax(0,1fr) auto;gap:7px}.products-refresh .filter-options button{padding:7px 9px;font-size:8px}.products-refresh .sort-control{gap:5px;font-size:6.5px}.products-refresh .sort-select-wrap select{width:100px;max-width:100px;font-size:8px}}
