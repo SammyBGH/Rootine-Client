@@ -180,4 +180,8 @@ html{--revealed-header-height:78px}
 html.has-revealed-header .detail{margin-top:var(--revealed-header-height);padding-top:0}
 html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height)}
 @media(max-width:700px){html{--revealed-header-height:66px}html.has-revealed-header .detail{margin-top:var(--revealed-header-height);padding-top:0}html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height)}}
-@media(max-width:700px){.mobile-drawer{position:fixed;top:var(--revealed-header-height,66px);left:0;right:0;max-height:calc(100vh - var(--revealed-header-height,66px));max-height:calc(100dvh - var(--revealed-header-height,66px));overflow-y:auto;overscroll-behavior:contain;z-index:29}}
+@media(max-width:700px){.mobile-drawer{position:fixed;top:var(--revealed-header-height,66px);left:0;right:0;max-height:calc(100vh - var(--revealed-header-height,66px));max-height:calc(100dvh - var(--revealed-header-height,66px));overflow-y:auto;overscroll-behavior:contain;z-index:40}}
+/* Header is out of flow while hidden, so route pages need no legacy top margin. */
+.checkout-page,.admin-page{margin-top:0}
+html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height);padding-top:14px}
+@media(max-width:700px){.checkout-page,.admin-page{margin-top:0}html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height);padding-top:8px}}
