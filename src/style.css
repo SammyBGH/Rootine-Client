@@ -70,3 +70,7 @@
 .product-card-refresh .quick-add{display:flex;align-items:center;justify-content:space-between;width:100%;height:48px;min-height:48px;margin-top:0;padding:0 2px 0 4px;white-space:nowrap}
 .product-card-refresh .quick-add>span{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px}
 @media(max-width:700px){.product-card-refresh{grid-template-rows:auto auto minmax(2.4em,2.4em) 1.1em 22px 44px}.product-card-refresh .quick-add{height:44px;min-height:44px}.product-card-refresh .quick-add>span{flex-basis:30px;width:30px;height:30px}}
+
+/* Use a CSS-drawn separator to avoid platform emoji rendering. */
+.hero-bottom-dot{display:inline-grid;place-items:center;flex:0 0 8px;width:8px;height:8px;color:transparent;font-size:0}
+.hero-bottom-dot::before{content:"";display:block;width:5px;height:5px;border:1px solid #e6efc7;transform:rotate(45deg);opacity:.9}
