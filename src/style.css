@@ -178,5 +178,5 @@
 /* Route pages start below the header once it has been revealed. */
 html{--revealed-header-height:78px}
 html.has-revealed-header .detail{margin-top:var(--revealed-header-height);padding-top:0}
-html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:calc(var(--revealed-header-height) + 18px)}
-@media(max-width:700px){html{--revealed-header-height:66px}html.has-revealed-header .detail{margin-top:var(--revealed-header-height);padding-top:0}html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:calc(var(--revealed-header-height) + 14px)}}
+html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height)}
+@media(max-width:700px){html{--revealed-header-height:66px}html.has-revealed-header .detail{margin-top:var(--revealed-header-height);padding-top:0}html.has-revealed-header .checkout-page,html.has-revealed-header .admin-page{margin-top:var(--revealed-header-height)}}
