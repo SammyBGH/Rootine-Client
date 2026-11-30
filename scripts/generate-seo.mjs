@@ -1,4 +1,4 @@
-import {mkdir, writeFile} from 'node:fs/promises';
+import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 
 const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -14,6 +14,9 @@ try {
 
 const output = resolve('dist');
 await mkdir(output, {recursive: true});
+const indexPath = resolve(output, 'index.html');
+const indexHtml = await readFile(indexPath, 'utf8');
+await writeFile(indexPath, indexHtml.replaceAll('__ROOTINE_SITE_ORIGIN__', origin));
 const robots = origin
   ? `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /account\nDisallow: /checkout\nSitemap: ${origin}/sitemap.xml\n`
   : 'User-agent: *\nDisallow: /\n';
